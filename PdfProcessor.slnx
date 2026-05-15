@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PdfProcessor.ApiGateway/PdfProcessor.ApiGateway.csproj" />
+    <Project Path="src/PdfProcessor.Application/PdfProcessor.Application.csproj" />
+    <Project Path="src/PdfProcessor.Domain/PdfProcessor.Domain.csproj" />
+    <Project Path="src/PdfProcessor.Infrastructure/PdfProcessor.Infrastructure.csproj" />
+    <Project Path="src/PdfProcessor.Worker/PdfProcessor.Worker.csproj" />
+  </Folder>
+</Solution>
